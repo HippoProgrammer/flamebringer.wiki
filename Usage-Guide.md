@@ -1,5 +1,5 @@
 ## Flamebringer Usage Guide
-_Last updated for v1.5.0 on 16/08/26_
+_Last updated for v1.5.0 on 16/08/26_ - OUTDATED
 ### FW and VFW
 __Automatic commands__ - for the simplest and most automated methods of operation
 
