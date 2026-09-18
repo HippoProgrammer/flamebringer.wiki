@@ -3,14 +3,15 @@ _Last updated for v1.7.0b4 on 18/09/26_
 ### FW and VFW
 __Automatic commands__ - for the simplest and most automated methods of operation
 
-`/halls acknowledge`: moves a bill into debate
+`/halls office acknowledge`: moves a bill into debate
+This calculates the end of debate and posts it into the thread. It also sets the debate tag.
 
-`/halls vote [name] [primary_author] [link] [type] [duration=48] [secondary_authorN]`: schedules a vote
+`/halls office vote [name] [primary_author] [link] [type] [duration=48] [secondary_authorN]`: schedules a vote
 - `name` - the name of the bill
 - `primary_author` - the primary author's Discord account (usually the author who posted the thread)
 - `link` - link to the text of the bill (in NS dispatch form)
 - `type` - select the proposal type
-- `duration` - number of hours the poll should run for, default 48h
+- `duration` - number of hours the poll should run for, default 48h (optional)
 - `secondary_authorN` - the Discord accounts of up to three secondary authors (optional)
 This does the entire vote scheduling for you, including locking the thread, setting tags, sending the header and footer images, and calculating quorum. 
 
@@ -27,7 +28,7 @@ __Manual commands__ - for more controlled and manual methods of operation
 `/halls manual poll [name] [treaty] [duration]`: only sends the vote poll
 - `name` - the name of the bill
 - `type` - select the proposal type
-- `duration` - number of hours the poll should run for, defaults to 48 hours
+- `duration` - number of hours the poll should run for, default 48h (optional)
 If you prefer to send the vote text yourself for fuller control, use this command to have more control over poll durations while doing other sections yourself.
 
 `/halls manual image [type]`: only sends a header or footer image
