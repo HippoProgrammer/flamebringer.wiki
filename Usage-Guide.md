@@ -1,24 +1,26 @@
 ## Flamebringer Usage Guide
-_Last updated for v1.6.0b4 on 03/09/26_
+_Last updated for v1.7.0b4 on 18/09/26_
 ### FW and VFW
 __Automatic commands__ - for the simplest and most automated methods of operation
 
-`/halls vote [name] [primary_author] [link] [type] [duration=72] [secondary_authorN]`: schedules a vote
+`/halls acknowledge`: moves a bill into debate
+
+`/halls vote [name] [primary_author] [link] [type] [duration=48] [secondary_authorN]`: schedules a vote
 - `name` - the name of the bill
 - `primary_author` - the primary author's Discord account (usually the author who posted the thread)
 - `link` - link to the text of the bill (in NS dispatch form)
 - `type` - select the proposal type
-- `duration` - number of hours the poll should run for, defaults to 48 hours
-- `secondary_authorN` - the Discord accounts of up to three secondary authors
+- `duration` - number of hours the poll should run for, default 48h
+- `secondary_authorN` - the Discord accounts of up to three secondary authors (optional)
 This does the entire vote scheduling for you, including locking the thread, setting tags, sending the header and footer images, and calculating quorum. 
 
-`/halls count [name] [status_msg] [poll_msg] [type] [quorum]`: counts a vote
+`/halls count [name] [type] [quorum] [status_msg] [poll_msg] `: counts a vote
 - `name` - the name of the bill
-- `status_msg` - a *link* to the **status** message posted by the bot (should be 'STATUS: AT VOTE'). right-click on the status message and click 'copy message link'
-- `poll_msg` - same as above but with the poll
 - `type` - select the proposal type
 - `quorum` - you can copy this from the vote text posted by `/halls vote`
-This does the counting for you, including quorum checking. It should verify that the links provided are valid messages, and does a little bit of sense checking to make sure the messages you've selected are the correct ones.
+- `status_msg` - a *link* to the **status** message posted by the bot (should be 'STATUS: AT VOTE'). right-click on the status message and click 'copy message link' (optional - autofills if not present)
+- `poll_msg` - same as above but with the poll (optional - autofills if not present)
+This does the counting for you, including quorum checking. It should verify that the links (if provided) are valid messages, and does a little bit of sense checking to make sure the messages you've selected are the correct ones.
 
 __Manual commands__ - for more controlled and manual methods of operation
 
